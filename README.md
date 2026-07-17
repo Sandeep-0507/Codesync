@@ -63,7 +63,7 @@ It uses **React**, **Socket.io**, **Firebase Authentication**, and **Firestore**
 ## Setup & Installation
 
 1. **Clone the repository**
-   - git clone https://github.com/kcs0727/CodeSync.git
+   - (https://github.com/Sandeep-0507/codesync.git)
    - cd ./CodeSync
 
 2. **Install dependencies** (both frontend & backend)
